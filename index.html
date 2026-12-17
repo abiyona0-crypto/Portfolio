@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abiyona Shaju | BCA Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Moving tile background and scroll progress bar -->
+  <div id="tiles" aria-hidden="true"></div>
+  <div id="progress" aria-hidden="true"></div>
+  <!-- Navigation -->
+  <header class="nav">
+    <a href="#home" class="logo">Abiyona Shaju</a>
+    <button id="menuBtn" class="icon-btn menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a><a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a><a href="#activities">Activities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeBtn" class="icon-btn" aria-label="Switch light or dark mode">◐</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="floaters" aria-hidden="true"><span>&lt;/&gt;</span><span>{ }</span><span>print()</span><span>;</span><span>01</span></div>
+      <div>
+        <h1>Abiyona Shaju</h1>
+        <p class="role">BCA 1st-Year Student at Jain University, Kochi</p>
+        <p class="typing">I’m <span id="typed"></span><span class="cursor">|</span></p>
+        <p>An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring computer science and developing practical skills through projects and continuous learning.</p>
+        <div class="actions">
+          <button class="btn" id="resumeBtn">Download Resume</button>
+          <a class="btn alt" href="#projects">View My Projects</a>
+          <button class="btn alt" data-link="github">GitHub</button>
+          <button class="btn alt" data-link="linkedin">LinkedIn</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div>
+      <span>Learning ✦ Building ✦ Debugging ✦ Exploring ✦ Improving ✦&nbsp;</span><span>Learning ✦ Building ✦ Debugging ✦ Exploring ✦ Improving ✦&nbsp;</span>
+    </div></div>
+
+    <section id="about">
+      <h2>About me</h2>
+      <!-- Edit these so they sound like you -->
+      <div class="grid">
+        <article class="card"><h3>Why BCA</h3><p>I chose BCA to understand how software works and to learn to build it myself.</p></article>
+        <article class="card"><h3>What interests me</h3><p>Programming, web design and solving problems step by step.</p></article>
+        <article class="card"><h3>Learning goals</h3><p>Strengthen my C and Python basics, practise regularly and finish small projects.</p></article>
+        <article class="card"><h3>Where I’m heading</h3><p>I hope to grow into a skilled developer and explore which field of computing suits me best.</p></article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills I’m building</h2>
+      <p>Honest levels: planned, learning or practising.</p>
+      <div class="grid" id="skillList"></div>
+    </section>
+
+    <section id="achievements" class="spotlight">
+      <h2>Achievements</h2>
+      <p>Entries marked “Sample” are placeholders, not real results.</p>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="achievementList"></div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>Sample project ideas. Mark each one done only after you build it.</p>
+      <div class="grid" id="projectList"></div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <div class="grid" id="certList"></div>
+    </section>
+
+    <section id="activities">
+      <h2>Workshops and activities</h2>
+      <ul class="timeline" id="activityList"></ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li><h3>Bachelor of Computer Applications (BCA)</h3><p>First year, Jain University, Kochi. Expected graduation: 2029 (edit).</p></li>
+        <li><h3>Higher Secondary (Class 12)</h3><p>[School name], [Board], [Year]</p></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <span id="emailText"></span><br>Location: Kochi, Kerala</p>
+      <div class="actions">
+        <button class="btn alt" data-link="github">GitHub</button>
+        <button class="btn alt" data-link="linkedin">LinkedIn</button>
+      </div>
+      <form id="contactForm" novalidate>
+        <label>Name <input name="name"></label>
+        <label>Email <input name="email" type="email"></label>
+        <label>Subject <input name="subject"></label>
+        <label>Message <textarea name="message" rows="5"></textarea></label>
+        <button class="btn" type="submit">Open in email app</button>
+        <p id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Abiyona Shaju<br><small>Rome photo: Jebulon, Wikimedia Commons (CC0)</small></footer>
+  <button id="topBtn" class="btn" aria-label="Back to top">↑</button>
+  <dialog id="preview">
+    <h3 id="previewTitle"></h3>
+    <img id="previewImg" alt="">
+    <form method="dialog"><button class="btn">Close</button></form>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
